@@ -1,0 +1,29 @@
+/* Write your CSS here */
+.todos-app {
+  background-color: #f4a261;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.todos-card {
+  background: #fff;
+  padding: 40px 60px;
+  border-radius: 12px;
+  width: 500px;
+}
+
+.heading {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: #d50057;
+  margin-bottom: 20px;
+}
+
+.todos-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
